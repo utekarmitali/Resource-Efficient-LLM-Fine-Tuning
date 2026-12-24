@@ -52,7 +52,7 @@ The data was cleaned, deduplicated and split using a stratified approach to pres
 
 ### Dataset exploration
 
-The following charts are taken from the dissertation and illustrate question and answer length distributions, common terms, AWS service coverage and question types.
+The dataset was processed with understanding of question and answer length distributions, common terms, AWS service coverage and question types.
 
 **Word and token count distributions** — most questions are relatively short, while answer lengths are more widely distributed and right-skewed.
 
