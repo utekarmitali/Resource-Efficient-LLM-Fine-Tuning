@@ -13,7 +13,7 @@ Three models were fine-tuned and compared on an AWS Cloud Services FAQ dataset:
 
 The experiments used Transfer Learning, instruction tuning and Parameter-Efficient Fine-Tuning (PEFT) with Low-Rank Adaptation (LoRA). The models were evaluated in terms of training efficiency, GPU utilisation, loss and generated-answer quality.
 
-The primary research question was whether a small organisation or individual could build a useful domain-specific assistant without training a model from scratch or relying entirely on paid, black-box AI services.
+The primary research question was whether a small organisation or individual could build a useful domain-specific assistant without training a model from scratch or relying entirely on paid, black-box AI services while benefiting from transfer learning.
 
 ## Objectives
 
