@@ -154,19 +154,6 @@ The dissertation includes loss curves for DeepSeek with 7-layer and 4-layer LoRA
 - Applying LoRA to more layers increased the number of trainable parameters and the associated training and memory overhead.
 - Stratified sampling mattered: the dissertation reports that models trained without stratification struggled to answer questions from AWS services excluded from the training set.
 
-## Deployment Feasibility
-
-The research investigated local and cloud deployment options. An attempt to deploy the trained model on the free Hugging Face Spaces tier encountered an insufficient-memory error.
-
-The dissertation concludes that the tested models exceeded the available local deployment resources and identifies GPU-backed cloud infrastructure, with the model packaged in a container and exposed through an API endpoint, as a potential deployment approach.
-
-Potential applications include:
-
-- AWS customer-support assistance.
-- Answering questions from an organisation's internal knowledge base.
-- Supporting employee onboarding and knowledge transfer.
-- Escalating questions to a human agent when the chatbot cannot provide a reliable answer.
-
 ## Limitations
 
 - Google Colab session and resource availability can affect compute measurements.
